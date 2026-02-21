@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Book Haven | Best Sellers</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+<nav class="navbar">
+    <h1 class="logo">📚 Book Haven</h1>
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="books.html">Books</a></li>
+        <li><a href="bestsellers.html">Best Sellers</a></li>
+        <li><a href="cart.html">Cart (<span id="cart-count">0</span>)</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+</header>
+
+<section class="container">
+    <h2>Best Sellers</h2>
+
+    <div class="book-grid">
+        <div class="book-card">
+            <img src="https://source.unsplash.com/300x400/?bestseller-book" alt="">
+            <h3>Top Masterpiece</h3>
+            <p>$25</p>
+            <button onclick="addToCart('Top Masterpiece',25)">Add to Cart</button>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Book Haven | All Rights Reserved</p>
+</footer>
+
+<script src="js/index.js"></script>
+</body>
+</html>
